@@ -223,6 +223,7 @@ import { ref } from "vue";
         { name: "基本情報技術者" },
         { name: "応用情報技術者" },
         { name: "AWS Certified Cloud Practitioner" },
+        { name: "AWS Certified Solutions Architect" },
         { name: "普通自動車免許" }
     ]
     const isExternalLink = (path:string) => {
